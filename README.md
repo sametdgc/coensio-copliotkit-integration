@@ -2,6 +2,18 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+### Prerequisites
+
+This project uses **CopilotKit** for AI features. You need an OpenAI API key.
+
+1. Create a file named `.env.local` in the root directory.
+2. Add your OpenAI API Key:
+   ```bash
+   OPENAI_API_KEY=sk-your_api_key_here
+   ```
+
+### Running the App
+
 First, run the development server:
 
 ```bash
